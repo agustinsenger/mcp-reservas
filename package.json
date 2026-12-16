@@ -1,0 +1,27 @@
+{
+  "name": "mcp-reservas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Servidor MCP de reservas para restaurantes, con pruebas y evaluación con Claude",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/servicio.test.ts tests/mcp.test.ts tests/evals.test.ts",
+    "eval": "tsx evals/correr.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
+    "@types/node": "^20.19.43",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}
