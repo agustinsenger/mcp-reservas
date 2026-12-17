@@ -11,8 +11,9 @@
     "build": "tsc -p tsconfig.build.json",
     "start": "node dist/index.js",
     "typecheck": "tsc --noEmit",
-    "test": "node --import tsx --test tests/servicio.test.ts tests/mcp.test.ts tests/evals.test.ts",
-    "eval": "tsx evals/correr.ts"
+    "test": "node --import tsx --test tests/servicio.test.ts tests/mcp.test.ts tests/evals.test.ts tests/claude-code.test.ts",
+    "eval": "tsx evals/correr.ts",
+    "eval:api": "tsx evals/correr.ts api"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",

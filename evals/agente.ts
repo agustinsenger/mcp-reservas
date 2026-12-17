@@ -4,7 +4,7 @@ import type { Entorno } from "./entorno.js";
 
 const MAX_VUELTAS = 8;
 
-const SISTEMA = `Sos el asistente de reservas de un restaurante y respondés por chat.
+export const SISTEMA =`Sos el asistente de reservas de un restaurante y respondés por chat.
 Hoy es miércoles ${AHORA.fecha} y son las ${AHORA.hora} en Argentina.
 Usá las herramientas para consultar o cambiar reservas; no supongas disponibilidad.
 Si falta un dato para reservar, pedilo. Respondé en español, en pocas líneas.
